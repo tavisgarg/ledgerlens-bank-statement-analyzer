@@ -10,9 +10,12 @@ A local-first browser tool for CA review of bank statements. Supports CSV and Ex
 
 CSV import and sample data work without an internet connection. Excel import and Excel report export use SheetJS from its CDN, so this initial V1 requires internet access for those features. Statement bytes are read and analysed inside the browser; they are not sent to a backend. The browser does make a request to fetch the SheetJS library. For fully offline use, place a local copy of SheetJS next to the page and update the script tag in `index.html` to reference that local file.
 
-## Share as a live demo
+## Live demo and source
 
-This is a static site and can be published on GitHub Pages, Cloudflare Pages, Netlify, or Amazon S3 + CloudFront. GitHub Pages is the simplest no-server route:
+- Live demo: https://tavisgarg.github.io/ledgerlens-bank-statement-analyzer/
+- Source code: https://github.com/tavisgarg/ledgerlens-bank-statement-analyzer
+
+This is a static site published on GitHub Pages. It has no application server or server-side file storage. GitHub Pages is the simplest no-server route:
 
 1. Create a public GitHub repository (for example, `ledgerlens-bank-analyzer`).
 2. Upload `index.html` and this README to the repository root.
