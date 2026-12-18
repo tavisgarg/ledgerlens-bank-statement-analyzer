@@ -6,7 +6,7 @@ A local-first browser tool for CA review of bank statements. Supports CSV and Ex
 
 1. Download/extract this folder.
 2. Open `index.html` in a recent Chrome, Edge, or Firefox browser.
-3. Use **Load sample** to explore, or upload an Excel/CSV statement.
+3. Upload an Excel/CSV statement and confirm the detected column mapping.
 
 CSV and Excel import/export work locally without a CDN request. The spreadsheet parser is bundled as `xlsx.full.min.js` beside `index.html`. Statement bytes are read and analysed inside the browser; they are not sent to a backend. Keep both files in the same folder when running locally or deploying.
 
@@ -29,11 +29,11 @@ The published page is a demo. Do not upload real client statements to a public w
 - Client name, Savings/Current account selection, configurable large-credit threshold, and return-filing setting.
 - Excel/CSV input with detected header row and editable column mapping.
 - Total credits, debits, opening/closing balance summary.
-- Checks for cash deposits, cash receipts, cash withdrawals, large credits, round-value receipts, returned/failed entries, interest, tax payments, running balance, and negative balances.
+- Checks for cash deposits, cash receipts, cash withdrawals, large credits, round-value receipts, returned/failed entries, interest, tax payments, running balance, and negative balances, with annual cash checks grouped by Indian financial year (April–March).
 - Month-wise, party-wise, category, tax-check, and transaction views.
 - Editable transaction categories; search/filter transactions.
 - Excel workbook with Summary, Transactions, Month-wise, Parties, Categories, and Review items sheets.
-- Synthetic demo statement.
+- Skips blank and repeated statement-header rows and displays a count of skipped rows.
 
 ## Important limitations
 
