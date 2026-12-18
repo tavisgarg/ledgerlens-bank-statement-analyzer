@@ -8,7 +8,7 @@ A local-first browser tool for CA review of bank statements. Supports CSV and Ex
 2. Open `index.html` in a recent Chrome, Edge, or Firefox browser.
 3. Use **Load sample** to explore, or upload an Excel/CSV statement.
 
-CSV import and sample data work without an internet connection. Excel import and Excel report export use SheetJS from its CDN, so this initial V1 requires internet access for those features. Statement bytes are read and analysed inside the browser; they are not sent to a backend. The browser does make a request to fetch the SheetJS library. For fully offline use, place a local copy of SheetJS next to the page and update the script tag in `index.html` to reference that local file.
+CSV and Excel import/export work locally without a CDN request. The spreadsheet parser is bundled as `xlsx.full.min.js` beside `index.html`. Statement bytes are read and analysed inside the browser; they are not sent to a backend. Keep both files in the same folder when running locally or deploying.
 
 ## Live demo and source
 
